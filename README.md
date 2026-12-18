@@ -43,6 +43,22 @@ See [`reports/methods.md`](reports/methods.md) for the full methods.
 | F6 | Phospho-specific, weak | 6.4% of phospho variance, < 1% elsewhere |
 | F7 | Oligodendrocyte / OPC | Oligodendrocyte sets; RB1/TP53 association |
 
+## Validation
+
+**Genome-wide gene-set ranking (script 09).** Script 07 ranks only the 5,000 genes that went into MOFA2 (by their weights). Ranking every filtered gene by its correlation with each factor (16,508 RNA, 10,409 proteins) gives the same picture: 86-88% of the gene sets significant before are still significant, 99% of them with the same direction, and NES values correlate at r = 0.84-0.96 for the main factors F1-F2 (RNA and protein).
+
+**External cohort: TCGA-GBM (script 10).** The factors were projected onto 284 TCGA primary tumours (RNA-seq only) with the MOFA2 RNA weights. In CPTAC this RNA-only projection reproduces the factor scores (r = 0.93 / 0.98 / 0.96 for F1 / F2 / F3). In TCGA:
+
+| Factor | Expectation from CPTAC | TCGA-GBM |
+|---|---|---|
+| F2 immune / myeloid | mesenchymal tumours | highest in Mesenchymal (median z 0.80 vs ≤ 0.13 elsewhere), subtype FDR 9e-24; anti-correlated with proliferation (ρ = −0.55) |
+| F3 proliferation | E2F / G2M programmes | ρ = 0.58 with an E2F-target score (p = 1e-26); highest in Proneural |
+| F5 IDH-mutant | IDH-mutant tumours | much higher in IDH-mutant (21) than wild-type tumours, FDR 7e-13; highest in G-CIMP |
+| F1 neuronal | Proneural / Neural, not Mesenchymal | higher in Neural and Proneural than Classical and Mesenchymal (FDR 1e-11) |
+| Survival | no factor after FDR | no factor after FDR (age-adjusted Cox, IDH-wildtype, n = 262, 217 deaths); F1 and F2 nominal p ≈ 0.02 |
+
+![TCGA](results/figures/10_tcga_factors_by_subtype.png)
+
 ## Figures
 
 | | |
@@ -79,6 +95,8 @@ flowchart LR
   D --> G
   G --> H[07 GSEA Hallmark + C8, purity check]
   H --> I[08 figures]
+  G --> J[09 genome-wide GSEA]
+  F --> K[10 TCGA-GBM projection]
 ```
 
 | Script | What it does |
@@ -92,10 +110,13 @@ flowchart LR
 | `06_interpret_factors.R` | Factor vs annotation tests, Cox, IDH sensitivity |
 | `07_pathway_enrichment.R` | fgsea on factor weights; purity sensitivity |
 | `08_final_figures.R` | Figures 1–5 |
+| `09_genomewide_gsea.R` | fgsea on genome-wide gene–factor correlations; comparison with 07 |
+| `10_tcga_validation.R` | Projection of the factors onto TCGA-GBM; subtypes, IDH, proliferation, survival |
 
 ## How to run
-Set the project folder as working directory and run the scripts in order,
-e.g. `Rscript scripts/05_mofa.R`. MOFA2 uses a Python backend (mofapy2); on
+Open `GBM-multi-omics.Rproj` (or set the project folder as working directory) and run
+`Rscript run_all.R`, or the scripts one by one in order. Exact package versions: `renv.lock`
+(`renv::restore()`). MOFA2 uses a Python backend (mofapy2); on
 Windows set it up with `scripts/00b_setup_python_mofa.R`. Random seed 2026
 throughout; package versions in `env/sessionInfo_*.txt`.
 
@@ -104,7 +125,7 @@ throughout; package versions in `env/sessionInfo_*.txt`.
 - Bulk tissue: factors mix cell composition with tumour-cell programmes.
 - GSEA uses the 5,000 model genes as background, not the whole genome.
 - No treatment data, so survival models are only age-adjusted.
-- No external validation cohort yet (e.g. TCGA-GBM RNA for F1–F3).
+- External validation is RNA-only (TCGA-GBM has no matched proteome), so protein-driven factors can only be checked through their RNA weights.
 
 ## Reference
 Wang L-B, et al. Proteogenomic and metabolomic characterization of human

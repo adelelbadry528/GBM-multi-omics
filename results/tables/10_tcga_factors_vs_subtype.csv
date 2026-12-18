@@ -1,0 +1,8 @@
+"factor","Classical","G-CIMP","IDHmut-codel","IDHmut-non-codel","IDHwt","Mesenchymal","Neural","Proneural","p_kruskal","FDR"
+"Factor1",-0.42,0.18,NA,NA,NA,-0.52,0.25,0.26,6.34e-12,1.11e-11
+"Factor2",-0.7,-0.72,NA,NA,NA,0.8,0.13,-0.6,1.45e-24,8.68e-24
+"Factor3",-0.57,0.44,NA,NA,NA,0.05,-0.58,0.94,2.79e-15,6.51e-15
+"Factor4",-0.1,-0.4,NA,NA,NA,0.01,0.07,0.64,0.00407,0.00475
+"Factor5",-0.58,2.53,NA,NA,NA,-0.46,-0.25,0.8,2.48e-24,8.68e-24
+"Factor6",-0.31,0.03,NA,NA,NA,-0.4,0.3,0.14,0.00305,0.00427
+"Factor7",0.37,0.55,NA,NA,NA,-0.01,0.17,0.15,0.106,0.106

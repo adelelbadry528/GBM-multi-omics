@@ -1,0 +1,87 @@
+Genes ranked: RNA 16508 | protein 10409 (script 07 used 5,000 per layer)
+
+Significant gene sets (padj < 0.05): weight-based (script 07) vs genome-wide ranking:
+  factor layer  collection sig_weights sig_genomewide sig_both
+ Factor1  prot C8_celltype         298            326      228
+ Factor2  prot C8_celltype         327            424      308
+ Factor3  prot C8_celltype         131            166      110
+ Factor4  prot C8_celltype         143            237      120
+ Factor5  prot C8_celltype         131            192      116
+ Factor6  prot C8_celltype         141            141       99
+ Factor7  prot C8_celltype          61             99       55
+ Factor1   rna C8_celltype         312            463      301
+ Factor2   rna C8_celltype         369            505      345
+ Factor3   rna C8_celltype          97            186       90
+ Factor4   rna C8_celltype         201            313      165
+ Factor5   rna C8_celltype         151            302      140
+ Factor6   rna C8_celltype         145            266      112
+ Factor7   rna C8_celltype          59            184       57
+ Factor1  prot    Hallmark          22             22       17
+ Factor2  prot    Hallmark          26             37       25
+ Factor3  prot    Hallmark          15             21       11
+ Factor4  prot    Hallmark          10             14        8
+ Factor5  prot    Hallmark           2              7        2
+ Factor6  prot    Hallmark          14             14        9
+ Factor7  prot    Hallmark           6             15        5
+ Factor1   rna    Hallmark          22             28       22
+ Factor2   rna    Hallmark          23             37       23
+ Factor3   rna    Hallmark           5             14        4
+ Factor4   rna    Hallmark          17             24       15
+ Factor5   rna    Hallmark           8             19        6
+ Factor6   rna    Hallmark           7             17        6
+ Factor7   rna    Hallmark           0              7        0
+ same_NES_sign_in_both NES_correlation
+                   228            0.91
+                   308            0.93
+                   110            0.86
+                   120            0.88
+                   116            0.84
+                    99            0.76
+                    55            0.83
+                   301            0.90
+                   344            0.93
+                    90            0.75
+                   163            0.77
+                   140            0.84
+                   111            0.57
+                    57            0.62
+                    17            0.91
+                    25            0.96
+                    11            0.94
+                     8            0.79
+                     2            0.81
+                     9            0.86
+                     5            0.89
+                    22            0.84
+                    23            0.96
+                     4            0.67
+                    15            0.87
+                     6            0.44
+                     5            0.60
+                     0            0.68
+
+Top Hallmark sets per factor, genome-wide RNA ranking:
+  factor                                    pathway   NES     padj
+ Factor1           HALLMARK_TNFA_SIGNALING_VIA_NFKB -3.67 6.15e-46
+ Factor1 HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION -3.43 8.34e-37
+ Factor1                    HALLMARK_MYC_TARGETS_V1 -2.99 4.93e-25
+ Factor2             HALLMARK_INFLAMMATORY_RESPONSE  3.38 2.05e-43
+ Factor2                       HALLMARK_E2F_TARGETS -3.67 1.31e-42
+ Factor2           HALLMARK_TNFA_SIGNALING_VIA_NFKB  3.31 6.19e-41
+ Factor3                       HALLMARK_E2F_TARGETS  3.85 4.07e-70
+ Factor3                    HALLMARK_G2M_CHECKPOINT  3.59 5.33e-53
+ Factor3                    HALLMARK_MYC_TARGETS_V1  3.26 4.33e-37
+ Factor4           HALLMARK_TNFA_SIGNALING_VIA_NFKB  2.82 2.08e-24
+ Factor4                           HALLMARK_HYPOXIA  2.71 2.44e-20
+ Factor4         HALLMARK_INTERFERON_ALPHA_RESPONSE -2.39 1.74e-08
+ Factor5 HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION -2.49 4.21e-14
+ Factor5         HALLMARK_OXIDATIVE_PHOSPHORYLATION -2.33 5.49e-11
+ Factor5                  HALLMARK_MTORC1_SIGNALING -2.06 8.69e-08
+ Factor6           HALLMARK_TNFA_SIGNALING_VIA_NFKB -2.50 6.22e-14
+ Factor6         HALLMARK_OXIDATIVE_PHOSPHORYLATION  2.50 6.22e-14
+ Factor6             HALLMARK_INFLAMMATORY_RESPONSE -2.30 5.56e-11
+ Factor7                 HALLMARK_PROTEIN_SECRETION  2.03 1.16e-04
+ Factor7                       HALLMARK_E2F_TARGETS -1.75 1.01e-03
+ Factor7            HALLMARK_ESTROGEN_RESPONSE_LATE -1.65 2.08e-03
+null device 
+          1 

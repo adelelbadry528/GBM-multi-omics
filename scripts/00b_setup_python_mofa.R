@@ -9,7 +9,7 @@
 #   1. Install Python 3.12 for Windows from https://www.python.org/downloads/
 #      and tick "Add python.exe to PATH" on the first installer screen.
 #   2. Restart RStudio (Session > Restart R) so R does not keep the failed
-#      Python connection, then setwd("D:/GBM multi omics project").
+#      Python connection, then open GBM-multi-omics.Rproj (or setwd() to the project folder).
 # Run once: source("scripts/00b_setup_python_mofa.R")
 # =============================================================================
 

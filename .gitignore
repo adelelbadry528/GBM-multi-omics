@@ -27,3 +27,10 @@ desktop.ini
 # Personal notes
 reports/learning_notes.md
 reports/project_walkthrough.md
+
+# Run logs
+results/logs/
+
+# External datasets (downloaded by the scripts)
+data/external/
+MANIFEST.txt
