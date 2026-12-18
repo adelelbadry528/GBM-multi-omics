@@ -1,0 +1,68 @@
+"factor","layer","class","pathway","NES","padj"
+"Factor1","prot","Astrocyte","ZHONG_PFC_C3_ASTROCYTE",2.08,2.78e-20
+"Factor2","prot","Astrocyte","ZHONG_PFC_MAJOR_TYPES_ASTROCYTES",-1.58,3.44e-05
+"Factor3","prot","Astrocyte","ZHONG_PFC_MAJOR_TYPES_ASTROCYTES",-3.32,2.47e-49
+"Factor5","prot","Astrocyte","ZHONG_PFC_C1_ASTROCYTE",1.88,0.0181
+"Factor7","prot","Astrocyte","FAN_EMBRYONIC_CTX_ASTROCYTE_2",-1.72,0.00403
+"Factor1","rna","Astrocyte","ZHONG_PFC_C3_ASTROCYTE",1.92,1.49e-13
+"Factor2","rna","Astrocyte","ZHONG_PFC_MAJOR_TYPES_ASTROCYTES",-2.34,7.1e-10
+"Factor3","rna","Astrocyte","FAN_EMBRYONIC_CTX_ASTROCYTE_2",-3.39,1.13e-21
+"Factor5","rna","Astrocyte","ZHONG_PFC_MAJOR_TYPES_ASTROCYTES",-2.04,1.11e-05
+"Factor7","rna","Astrocyte","DESCARTES_FETAL_CEREBRUM_ASTROCYTES",-2.33,1.39e-13
+"Factor1","prot","Endothelial / pericyte","DESCARTES_FETAL_CEREBRUM_VASCULAR_ENDOTHELIAL_CELLS",-2.21,2.13e-10
+"Factor2","prot","Endothelial / pericyte","MANNO_MIDBRAIN_NEUROTYPES_HENDO",1.91,1.69e-16
+"Factor3","prot","Endothelial / pericyte","FAN_EMBRYONIC_CTX_BRAIN_ENDOTHELIAL_1",-1.61,0.000955
+"Factor4","prot","Endothelial / pericyte","DESCARTES_FETAL_CEREBELLUM_VASCULAR_ENDOTHELIAL_CELLS",1.63,0.000479
+"Factor5","prot","Endothelial / pericyte","FAN_EMBRYONIC_CTX_BIG_GROUPS_BRAIN_ENDOTHELIAL",-2.24,1.17e-10
+"Factor7","prot","Endothelial / pericyte","MANNO_MIDBRAIN_NEUROTYPES_HPERIC",1.41,0.0131
+"Factor1","rna","Endothelial / pericyte","FAN_EMBRYONIC_CTX_BIG_GROUPS_BRAIN_ENDOTHELIAL",-2.24,8.52e-07
+"Factor2","rna","Endothelial / pericyte","MANNO_MIDBRAIN_NEUROTYPES_HENDO",1.57,6.36e-05
+"Factor5","rna","Endothelial / pericyte","FAN_EMBRYONIC_CTX_BRAIN_ENDOTHELIAL_2",-2.47,5.96e-09
+"Factor1","prot","Microglia / myeloid","FAN_EMBRYONIC_CTX_BIG_GROUPS_BRAIN_IMMUNE",-3.03,8.75e-14
+"Factor2","prot","Microglia / myeloid","FAN_EMBRYONIC_CTX_MICROGLIA_1",-3.76,1.79e-29
+"Factor3","prot","Microglia / myeloid","FAN_EMBRYONIC_CTX_MICROGLIA_1",3.65,6.06e-41
+"Factor4","prot","Microglia / myeloid","FAN_EMBRYONIC_CTX_BIG_GROUPS_MICROGLIA",-1.94,1.54e-07
+"Factor5","prot","Microglia / myeloid","DESCARTES_FETAL_CEREBRUM_MICROGLIA",2.55,1.09e-14
+"Factor7","prot","Microglia / myeloid","FAN_EMBRYONIC_CTX_BIG_GROUPS_MICROGLIA",2.23,8.23e-10
+"Factor1","rna","Microglia / myeloid","FAN_EMBRYONIC_CTX_BRAIN_MYELOID",-3.66,2.03e-19
+"Factor2","rna","Microglia / myeloid","FAN_EMBRYONIC_CTX_MICROGLIA_1",-4.2,1.42e-29
+"Factor3","rna","Microglia / myeloid","FAN_EMBRYONIC_CTX_MICROGLIA_1",3.5,2.64e-48
+"Factor5","rna","Microglia / myeloid","FAN_EMBRYONIC_CTX_MICROGLIA_1",-2.14,0.000131
+"Factor7","rna","Microglia / myeloid","ZHONG_PFC_MAJOR_TYPES_MICROGLIA",2.33,5.37e-08
+"Factor1","prot","Neuron","MANNO_MIDBRAIN_NEUROTYPES_HSERT",2.29,5.57e-51
+"Factor2","prot","Neuron","MANNO_MIDBRAIN_NEUROTYPES_HNBM",-2.03,3.55e-08
+"Factor3","prot","Neuron","MANNO_MIDBRAIN_NEUROTYPES_HNBM",1.96,4.06e-06
+"Factor5","prot","Neuron","MANNO_MIDBRAIN_NEUROTYPES_HNBM",1.82,0.000197
+"Factor7","prot","Neuron","MANNO_MIDBRAIN_NEUROTYPES_HNBGABA",-1.61,0.000241
+"Factor1","rna","Neuron","MANNO_MIDBRAIN_NEUROTYPES_HNBGABA",2.04,2.34e-39
+"Factor2","rna","Neuron","MANNO_MIDBRAIN_NEUROTYPES_HNBM",-2.69,6.97e-15
+"Factor3","rna","Neuron","MANNO_MIDBRAIN_NEUROTYPES_HNBM",2.21,1.64e-09
+"Factor5","rna","Neuron","MANNO_MIDBRAIN_NEUROTYPES_HNBML1",2.6,4.08e-15
+"Factor7","rna","Neuron","DESCARTES_FETAL_CEREBRUM_INHIBITORY_NEURONS",-1.73,0.036
+"Factor1","prot","Oligodendrocyte / OPC","ZHONG_PFC_C1_OPC",-2.56,3.24e-12
+"Factor2","prot","Oligodendrocyte / OPC","ZHONG_PFC_C1_OPC",-3.67,3.26e-33
+"Factor3","prot","Oligodendrocyte / OPC","ZHONG_PFC_C1_OPC",3.61,1.79e-43
+"Factor4","prot","Oligodendrocyte / OPC","ZHONG_PFC_C1_OPC",1.47,0.0478
+"Factor5","prot","Oligodendrocyte / OPC","DESCARTES_FETAL_CEREBELLUM_OLIGODENDROCYTES",2.35,3.13e-06
+"Factor7","prot","Oligodendrocyte / OPC","FAN_EMBRYONIC_CTX_OLIG",3.55,1.23e-67
+"Factor1","rna","Oligodendrocyte / OPC","ZHONG_PFC_C1_OPC",-2.67,2.99e-09
+"Factor2","rna","Oligodendrocyte / OPC","ZHONG_PFC_C1_OPC",-4.03,5.76e-27
+"Factor3","rna","Oligodendrocyte / OPC","ZHONG_PFC_C1_OPC",3.58,1.47e-52
+"Factor5","rna","Oligodendrocyte / OPC","DESCARTES_FETAL_CEREBELLUM_OLIGODENDROCYTES",2.67,1.65e-10
+"Factor7","rna","Oligodendrocyte / OPC","FAN_EMBRYONIC_CTX_OLIG",4.38,1.21e-72
+"Factor1","prot","Progenitor / cycling","ZHONG_PFC_MAJOR_TYPES_NPCS",-2.94,4.4e-13
+"Factor2","prot","Progenitor / cycling","FAN_EMBRYONIC_CTX_NSC_2",-3.83,8.8e-35
+"Factor3","prot","Progenitor / cycling","FAN_EMBRYONIC_CTX_NSC_2",3.69,4.62e-45
+"Factor4","prot","Progenitor / cycling","FAN_EMBRYONIC_CTX_NSC_2",1.72,0.00233
+"Factor5","prot","Progenitor / cycling","MANNO_MIDBRAIN_NEUROTYPES_HRGL2A",1.34,0.0481
+"Factor7","prot","Progenitor / cycling","MANNO_MIDBRAIN_NEUROTYPES_HRGL2C",1.63,0.00277
+"Factor1","rna","Progenitor / cycling","ZHONG_PFC_C8_ORG_PROLIFERATING",-2.3,0.000195
+"Factor2","rna","Progenitor / cycling","FAN_EMBRYONIC_CTX_NSC_2",-4.14,7.31e-30
+"Factor3","rna","Progenitor / cycling","FAN_EMBRYONIC_CTX_NSC_2",3.48,3.97e-44
+"Factor5","rna","Progenitor / cycling","ZHONG_PFC_C8_ORG_PROLIFERATING",-1.77,0.0247
+"Factor7","rna","Progenitor / cycling","MANNO_MIDBRAIN_NEUROTYPES_HRGL1",-1.73,0.000319
+"Factor1","prot","T / B lymphocyte","FAN_EMBRYONIC_CTX_BRAIN_EFFECTOR_T_CELL",-2.06,1e-04
+"Factor2","prot","T / B lymphocyte","FAN_EMBRYONIC_CTX_BRAIN_EFFECTOR_T_CELL",2.06,1.85e-06
+"Factor4","prot","T / B lymphocyte","FAN_EMBRYONIC_CTX_BRAIN_B_CELL",-1.71,0.0155
+"Factor1","rna","T / B lymphocyte","FAN_EMBRYONIC_CTX_BRAIN_EFFECTOR_T_CELL",-2.88,2.18e-10
+"Factor2","rna","T / B lymphocyte","FAN_EMBRYONIC_CTX_BRAIN_EFFECTOR_T_CELL",2.39,5.06e-13

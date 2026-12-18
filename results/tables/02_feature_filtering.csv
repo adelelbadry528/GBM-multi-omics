@@ -1,0 +1,4 @@
+"layer","before","after_filter","rule"
+"rna",19005,16508,"zero in <= 20% tumours"
+"prot",11141,10409,"NA in <= 50% tumours"
+"phos",86554,31010,"NA in <= 50% tumours"

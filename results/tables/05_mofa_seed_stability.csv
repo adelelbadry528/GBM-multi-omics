@@ -1,0 +1,8 @@
+"factor","seed1","seed2","seed3","seed4","K_other","stable"
+"Factor1",1,1,1,1,"7/7/7/7",TRUE
+"Factor2",0.99,1,1,1,"7/7/7/7",TRUE
+"Factor3",1,1,1,0.87,"7/7/7/7",TRUE
+"Factor4",1,1,1,1,"7/7/7/7",TRUE
+"Factor5",1,1,1,1,"7/7/7/7",TRUE
+"Factor6",1,1,1,1,"7/7/7/7",TRUE
+"Factor7",1,1,1,0.8,"7/7/7/7",FALSE

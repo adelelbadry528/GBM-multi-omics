@@ -1,0 +1,16 @@
+"gene","n_mutated","n_with_data"
+"IDH1",4,98
+"IDH2",0,98
+"EGFR",16,98
+"TP53",19,98
+"PTEN",8,98
+"NF1",2,98
+"PIK3CA",7,98
+"PIK3R1",5,98
+"RB1",4,98
+"ATRX",4,98
+"PDGFRA",2,98
+"CDKN2A",1,98
+"BRAF",1,98
+"IDH1_R132",3,98
+"TERT_promoter",44,98

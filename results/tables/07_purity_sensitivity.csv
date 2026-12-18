@@ -1,0 +1,8 @@
+"factor","n_all","p_subtype_all","n_pure","p_subtype_no_lowpurity","rho_immune_no_lowpurity"
+"Factor1",98,5.48e-14,91,1.01e-12,-0.38
+"Factor2",98,4.97e-12,91,3.74e-11,0.9
+"Factor3",98,0.732,91,0.828,0.05
+"Factor4",98,0.905,91,0.974,0.03
+"Factor5",98,0.000398,91,0.000977,0.18
+"Factor6",98,0.663,91,0.651,-0.02
+"Factor7",98,0.0642,91,0.0622,-0.05

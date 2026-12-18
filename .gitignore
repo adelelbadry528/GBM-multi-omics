@@ -1,0 +1,29 @@
+# Large / original data (download instructions in data/raw/README_data.md)
+data/raw/*
+!data/raw/README_data.md
+data/processed/*
+!data/processed/.gitkeep
+*.cct
+*.tsi
+*.maf
+*.maf.gz
+*.rds
+*.RData
+*.hdf5
+*.h5
+
+# R / RStudio
+.Rhistory
+.Rproj.user/
+.Rdata
+renv/library/
+renv/staging/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Personal notes
+reports/learning_notes.md
+reports/project_walkthrough.md

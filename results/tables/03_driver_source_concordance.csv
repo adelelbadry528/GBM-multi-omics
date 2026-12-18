@@ -1,0 +1,7 @@
+"gene","linkedomics_MAF","pancan_meta","paper_any_alter","paper_note"
+"TP53",19,32,32,"Table S1 includes CNV/SV/fusion, not only point mutations"
+"PTEN",8,32,50,"Table S1 includes CNV/SV/fusion, not only point mutations"
+"EGFR",16,24,46,"Table S1 includes CNV/SV/fusion, not only point mutations"
+"PIK3CA",7,12,14,"Table S1 includes CNV/SV/fusion, not only point mutations"
+"RB1",4,11,12,"Table S1 includes CNV/SV/fusion, not only point mutations"
+"ATRX",4,10,10,"Table S1 includes CNV/SV/fusion, not only point mutations"
