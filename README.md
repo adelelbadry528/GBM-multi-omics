@@ -59,6 +59,22 @@ See [`reports/methods.md`](reports/methods.md) for the full methods.
 
 ![TCGA](results/figures/10_tcga_factors_by_subtype.png)
 
+**Phosphosites corrected for protein abundance (script 11).** A phosphosite can change only because its protein changes. For each site (30,210 with enough data, 97.7% with the protein measured) the protein level was regressed out; the protein explains a median 23% of the site's variance (IQR 9-41%; more than half for 15% of sites). MOFA2 refitted with these residuals instead of the raw phospho layer gives the same 7 factors (|r| of factor scores 0.89-0.996 with the original ones). The phospho layer's share of variance falls from 52% to 31%, mostly in F1 (26% to 6.5%): much of the "neuronal" phospho signal simply follows protein amount. The phospho-specific factor (original F6) gets stronger (6.4% to 11.5%), so it is not a protein-abundance artefact.
+
+**Kinase activity (script 12, KSEA).** Each protein-adjusted site was scored by its correlation with each factor, and a kinase was scored by the mean of its known substrates (PhosphoSitePlus, human; 1,056 substrate sites measured; 58 kinases with at least 5). Main results (FDR < 0.05):
+
+| Factor | Kinases with higher substrate phosphorylation | Reading |
+|---|---|---|
+| F3 proliferation | CDK2 (z = 9.4), CDK1 (8.0), CDK5, CDK6, CDK4 | cell-cycle kinases, matching the E2F/G2M gene sets |
+| F2 immune / myeloid | PRKACA, PAK1, AURKB, ROCK1, PRKG1, MAPK3 | PKA, cytoskeleton (PAK1, ROCK1) and ERK signalling |
+| F6 phospho-specific | AKT1, PRKCA, RPS6KB1, RPS6KA1, PRKACA | AKT / mTOR-S6K / RSK signalling |
+| F5 IDH-mutant | PRKACA, AKT1, MTOR, PRKCZ, SGK1 | AKT / mTOR (6 tumours only) |
+| F4 blood | CDK1, CDK2, MAPK1, MAPK3 | unclear; F4 is a sampling signal |
+
+F1 has no significant kinase. These are inferences from known substrates, not measured kinase activity, and PhosphoSitePlus covers well-studied kinases best.
+
+![KSEA](results/figures/12_kinase_activity_heatmap.png)
+
 ## Figures
 
 | | |
@@ -97,6 +113,8 @@ flowchart LR
   H --> I[08 figures]
   G --> J[09 genome-wide GSEA]
   F --> K[10 TCGA-GBM projection]
+  C --> L[11 protein-adjusted phospho, MOFA2 refit]
+  L --> M[12 KSEA kinase activity]
 ```
 
 | Script | What it does |
@@ -112,6 +130,8 @@ flowchart LR
 | `08_final_figures.R` | Figures 1–5 |
 | `09_genomewide_gsea.R` | fgsea on genome-wide gene–factor correlations; comparison with 07 |
 | `10_tcga_validation.R` | Projection of the factors onto TCGA-GBM; subtypes, IDH, proliferation, survival |
+| `11_phospho_protein_residuals_mofa.R` | Phosphosites adjusted for protein level; MOFA2 refit with the residuals |
+| `12_kinase_activity.R` | KSEA kinase activity per factor (PhosphoSitePlus substrates) |
 
 ## How to run
 Open `GBM-multi-omics.Rproj` (or set the project folder as working directory) and run

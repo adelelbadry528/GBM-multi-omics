@@ -1,0 +1,35 @@
+Phosphosites after the missingness filter: 31010 | with the protein measured: 30298 (97.7%)
+Sites with >= 20 tumours with both values: 30210 
+Share of phosphosite variance explained by its protein (R^2): median 0.228 | IQR 0.092-0.408 | sites with R^2 > 0.5: 4599 (15.2%)
+null device 
+          1 
+Top-variable residual sites overlapping the original phospho input: 3477 of 5000
+
+Factors kept: 7 (original model: 7 )
+Total variance explained per layer (%), new model:
+ rna prot phos 
+28.5 50.2 31.1 
+Summed variance explained per layer (%), original vs new:
+                  rna prot phos
+original         28.1 50.6 51.7
+residual_phospho 28.5 50.3 31.4
+
+Variance explained per factor (%), new model:
+         rna prot phos
+Factor1 11.0 23.5  6.5
+Factor2  8.0 10.9  3.3
+Factor3  0.2  0.7 11.5
+Factor4  0.6  5.6  4.2
+Factor5  3.1  4.5  2.4
+Factor6  2.9  3.0  2.2
+Factor7  2.7  2.1  1.3
+
+Best match of each original factor in the new model (|Pearson r| of factor scores):
+ original_factor best_new_factor abs_r phospho_R2_original phospho_R2_new
+         Factor1         Factor1 0.989                25.9            6.5
+         Factor2         Factor2 0.985                 7.7            3.3
+         Factor3         Factor5 0.996                 3.5            2.4
+         Factor4         Factor4 0.989                 3.1            4.2
+         Factor5         Factor6 0.958                 2.7            2.2
+         Factor6         Factor3 0.984                 6.4           11.5
+         Factor7         Factor7 0.888                 2.4            1.3

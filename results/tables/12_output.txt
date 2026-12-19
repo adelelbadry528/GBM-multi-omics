@@ -1,0 +1,82 @@
+Phosphopeptides: 30210 | residue-level sites: 37187 
+PhosphoSitePlus human kinase-substrate links: 9757 | substrate sites measured here: 1056 
+Kinases tested per factor (>= 5 substrate sites): 58 
+
+Factor1: FDR < 0.05 for 0 kinases. Top (z > 0 = substrates more phosphorylated where the factor is high):
+  kinase  m     z   FDR
+   AURKB 29 -2.92 0.111
+   CHEK1 33 -2.83 0.111
+     ATM 18 -2.76 0.111
+    CDK5 28  2.56 0.152
+   AURKA 13 -2.26 0.247
+   PRKDC  7 -2.23 0.247
+  DYRK1A  7 -1.96 0.415
+ CSNK2A1 86 -1.79 0.488
+
+Factor2: FDR < 0.05 for 9 kinases. Top (z > 0 = substrates more phosphorylated where the factor is high):
+ kinase  m     z      FDR
+ PRKACA 94  5.44 3.12e-06
+   PAK1 16  4.35 3.92e-04
+  AURKB 29  3.99 1.27e-03
+  ROCK1 11  3.56 5.30e-03
+  PRKG1  8  3.47 6.04e-03
+ DYRK1A  7 -3.16 1.54e-02
+  MAPK3 75  3.06 1.82e-02
+   CDK4 12 -2.85 3.13e-02
+
+Factor3: FDR < 0.05 for 6 kinases. Top (z > 0 = substrates more phosphorylated where the factor is high):
+ kinase   m     z      FDR
+   CDK2 174  9.35 5.30e-19
+   CDK1 138  7.98 4.17e-14
+   CDK5  28  4.45 1.68e-04
+   CDK6  10  3.58 5.07e-03
+   CDK4  12  3.51 5.19e-03
+  PRKCA  40 -3.16 1.53e-02
+  MAPK3  75  2.33 1.63e-01
+ PRKACA  94 -2.03 2.69e-01
+
+Factor4: FDR < 0.05 for 4 kinases. Top (z > 0 = substrates more phosphorylated where the factor is high):
+ kinase   m    z      FDR
+   CDK2 174 4.95 4.36e-05
+   CDK1 138 4.13 1.06e-03
+  MAPK1  93 4.03 1.09e-03
+  MAPK3  75 3.95 1.11e-03
+   EGFR   8 2.55 1.26e-01
+ MAPK14  34 2.48 1.28e-01
+ MAPK11   8 2.41 1.31e-01
+   ABL1   9 2.29 1.58e-01
+
+Factor5: FDR < 0.05 for 7 kinases. Top (z > 0 = substrates more phosphorylated where the factor is high):
+ kinase  m    z     FDR
+ PRKACA 94 4.07 0.00205
+   AKT1 56 3.97 0.00205
+   MTOR 34 3.35 0.01430
+  PRKCZ  7 3.29 0.01430
+  AURKB 29 3.19 0.01670
+   SGK1  6 3.13 0.01720
+    RET  6 2.80 0.04210
+  PRKCA 40 2.69 0.05110
+
+Factor6: FDR < 0.05 for 6 kinases. Top (z > 0 = substrates more phosphorylated where the factor is high):
+  kinase  m    z      FDR
+    AKT1 56 5.18 1.31e-05
+   PRKCA 40 4.94 2.21e-05
+ RPS6KB1 17 4.11 7.75e-04
+  PRKACA 94 3.78 2.27e-03
+ RPS6KA1 19 3.59 3.87e-03
+   DYRK2  5 3.20 1.32e-02
+ RPS6KA3 14 2.68 6.07e-02
+   AURKB 29 2.42 1.12e-01
+
+Factor7: FDR < 0.05 for 1 kinases. Top (z > 0 = substrates more phosphorylated where the factor is high):
+  kinase  m     z    FDR
+ CSNK2A1 86 -3.67 0.0141
+   AURKB 29 -2.72 0.1820
+   PRKCA 40  2.53 0.1820
+    SGK1  6  2.50 0.1820
+   AURKA 13 -2.38 0.2010
+   PRKCI  6 -2.20 0.2640
+ RPS6KB1 17 -2.09 0.2640
+    PAK1 16 -2.04 0.2640
+null device 
+          1 

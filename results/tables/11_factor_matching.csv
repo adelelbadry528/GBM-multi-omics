@@ -1,0 +1,8 @@
+"original_factor","best_new_factor","abs_r","phospho_R2_original","phospho_R2_new"
+"Factor1","Factor1",0.989,25.9,6.5
+"Factor2","Factor2",0.985,7.7,3.3
+"Factor3","Factor5",0.996,3.5,2.4
+"Factor4","Factor4",0.989,3.1,4.2
+"Factor5","Factor6",0.958,2.7,2.2
+"Factor6","Factor3",0.984,6.4,11.5
+"Factor7","Factor7",0.888,2.4,1.3

@@ -64,5 +64,14 @@ cell classes and the significant set with the largest |NES| per class is shown.
 **Limitations.** 99 tumours (and only 6 IDH-mutant, 12 RB1-altered) limit
 power; GSEA background is the 5,000 genes in the model, not the genome; bulk
 data cannot separate cell composition from cell-intrinsic programmes; no
-treatment data were available for the survival models; results were not
-validated in an independent cohort.
+treatment data were available for the survival models; external validation
+(TCGA-GBM) is RNA-only.
+
+**Follow-up analyses (scripts 09-12).** Genome-wide fgsea on gene-factor
+correlations (09); projection of the factors onto 284 TCGA-GBM tumours with the
+RNA weights (10); phosphosite levels adjusted for protein abundance by linear
+regression per site, then MOFA2 refitted with the residuals (11); and kinase
+activity per factor with a KSEA z-score over PhosphoSitePlus human substrates
+(KSEAapp table, at least 5 measured substrate sites), each site scored by the
+correlation of its protein-adjusted level with the factor (12). Results are in
+README.md.
